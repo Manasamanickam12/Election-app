@@ -1,0 +1,19 @@
+{
+  "name": "election-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "vite preview",
+    "fetch-symbols": "node scripts/fetch-symbols.js"
+    ,"fetch-symbols-wiki": "node scripts/fetch-symbols-wiki.js"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
